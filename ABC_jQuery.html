@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <title>ABC Learning Center</title>
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="keywords" content="html,Java,ABC,ABC learning,ABC learning center, Learning Center, Home, About us, Contact us, Sitemap, Courses, html details, Java details">
+            <link rel="stylesheet" href="CSS/Styles.css">
+			<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+			<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+			<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+            <meta name="description" content="ABC">
+			<script>
+				$(document).ready(function(){
+					$(".Buttons a").click(function(){
+						$(this).tab('show');
+                    });   
+                    $("#courses a").click(function(){
+                        $(this).tab('show');
+
+                    });
+                    $("#registration a").click(function(){
+                        $(this).tab('show');
+
+                    });
+
+                    $(".Sitemap a").click(function(){
+						$(this).tab('show');
+                    });
+
+
+                });
+                
+                
+                
+                
+                function isInputNumber(evt) {                       //number validation in registration form
+                    var ch = String.fromCharCode(evt.which);
+
+                    if(!(/[0-9]/.test(ch))) {
+                        evt.preventDefault();
+                    }
+                }
+
+                function lettersOnly(input) {                       //letter validation in registration form
+                    var regex = /[^a-z]/gi;
+                    input.value = input.value.replace(regex,"");
+                }
+			</script>
+        </head>
+
+        <body>
+			<!---------Starting point of the header content----------->
+			<section class="header">
+				<nav>
+					<div class="header">
+                        <div id="Logo1">
+                            <a href="ABC_jQuery.html" aria-label="logo"><img src="Img/Logo.png" alt="logo"></a>
+                        </div>
+                        <div id="Logo2">
+                            <a href="ABC_jQuery.html" aria-label="logo"><img src= "Img/Logo.png" alt="logo"></a>
+                        </div>
+                        <header id="Name">
+                            <p id="nam"><b> ABC Learning Center </b></p>
+                        </header>
+                    </div>
+				</nav>
+            </section>
+
+				<!-- Creating Menu -->
+            <section class="Menu1">	
+                <div class="Menu">
+                    <br>
+                    <center>
+                        <div id="menu">
+                            <h1><u>Menu</u></h1>
+                        </div>
+    
+                        <!-- creating Buttons and Navigation -->
+                        <div class="Buttons">
+                            <a href="#Home" aria-label="Home"><button id="B1"><b>Home</b></button></a>
+                            <br><br><br>
+                            <a href="#about_us" aria-label="about_us"><button id="B2"><b>About Us</b></button></a>
+                            <br><br><br>
+                            <a href="#contact_us" aria-label="contact_us"><button id="B3"><b>Contact Us</b></button></a>
+                            <br><br><br>
+                            <a href="#courses" aria-label="courses"><button id="B4"><b>Courses</b></button></a>
+                            <br><br><br>
+                            <a href="#site_map" aria-label="site_map"><button id="B5"><b>Sitemap</b></button></a>
+                            <br><br><br>
+                            <a href="#privacy_policy" aria-label="privacy_policy"><button id="B6"><b>Privacy Policy</b></button></a>
+                        </div>
+                    </center>
+                </div>
+			</section>
+            
+            <!-- Starting Contents -->
+
+			<section class="Content">
+				<div class="tab-content">
+
+                    <!-- Starting Home -->
+                    <div id="Home" class="tab-pane fade in active">
+                        <div class="Welcome">
+                            <div id="Welcome">
+                                <h1><i> Welcome to ABC Learning Center </i></h1>
+                            </div>
+                        </div>
+                        <div class="Offers">
+                            <div id="Topic">
+                                <h1><i> Offers</i></h1>
+                            </div>
+                            <ol id="list1">
+                                <li>Blended Learning System.</li>
+                                <br>
+                                <li>The ability to turn your classroom knowledge into skills while learning.</li>
+                                <br>
+                                <li>50+ Professional Lectures.</li>
+                                <br>
+                                <li>2000+ World class graduates.</li>
+                                <br>
+                                <li>20+ years of experience.</li>
+                            </ol>
+                        </div>
+                        <div class="Benefits">
+                            <div id="Topic">
+                                <h1><i>Benefits</i></h1>
+                            </div>
+                            <ol id="list1">
+                                <li>3 years work experience at the end of the degree.</li>
+                                <br>
+                                <li>Job opportunities in over 50+ countries.</li>
+                                <br>
+                                <li>Having more value compared to other degrees.</li>
+                                <br>
+                                <li>Being able to go to a higher salary in a short period of time.</li>
+                            </ol>
+                        </div>
+                        <div class="Image1">
+                            <img id="image1" src="Img/Home3.jpg" alt="Home">
+                        </div>
+                        <div class="Story">
+                            <div id="Topic"><h1><i>Success Stories</i></h1></div>
+                            <img id="S1" src="Img/Success1.jpg" alt="Success1">
+                            <img id="S2" src="Img/success2.jpg" alt="Success2">
+                            <img id="S3" src="Img/Success3.jpg" alt="Success3">
+                            <img id="S4" src="Img/Success4.jpg" alt="Success4">
+                            <img id="S4" src="Img/Success5.jpg" alt="Success5">
+                        </div>
+                    </div>
+
+                    <!-- Starting About Us Page -->
+					<div id="about_us" class="tab-pane fade">
+						<div class="Mission">
+                            <h1 id="Topic">
+                                <i>Mission</i>
+                            </h1>            
+                            <p id="p1">
+                                Our mission is to develop creative and highly skilled professionals with an international 
+                                vision who will make a significant contribution to the global knowledge economy.
+                            </p>
+                        </div>
+                        <div class="Img1">
+                            <img id="img1" src="Img/Img1.png" alt="Img1">
+                            <img id="img2" src="Img/Img2.png" alt="Img2">
+                        </div>
+                        <div class="Vision">
+                            <h1 id="Topic">
+                                <i>Vision</i>
+                            </h1>
+                            <p id="p1">
+                                To be recognized as a leader in higher education and research, providing a transformational educational experience.
+                            </p>
+                        </div>
+                        <div class="Who">
+                            <h1 id="Topic">
+                                <i>Who We Are:</i>
+                            </h1>
+                            <p id="p1">
+                                We're over 30,000 members in 50 countries, and a wider community of business leaders, 
+                                educators, practitioners and policy-makers all committed to our mission.
+                            </p>
+                        </div>
+                        <div class="Img3">
+                            <img id="img3" src="Img/Img3.jpg" alt="Img3">
+                        </div>
+                        <div class="Report">
+                            <div id="Topic">
+                                <h1><i>Annual Reports:</i></h1>
+                            </div>
+                            <br>
+                            <button id="R2020"><b><i>2020</i></b></button>
+                            <button id="R2019"><b><i>2019</i></b></button>
+                            <button id="R2018"><b><i>2018</i></b></button>
+                            <br><br><br><br>
+                            <button id="R2017"><b><i>2017</i></b></button>
+                            <button id="R2016"><b><i>2016</i></b></button>
+                        </div>
+					</div>
+
+                    <!-- Contact Us Page -->
+
+					<div id="contact_us" class="tab-pane fade">
+                        <div class="Cont1">
+                            <div id="Num1">
+                                <label id="lab"><h1> :: E-mail Address : </h1></label>
+                                <div >
+                                    <h2 id="con1"><i>ABC.Leaning.Cener@gmail.com</i></h2>
+                                </div>
+                                <label id="lab"><h1> :: Telephone Number : </h1></label>
+                                <h2 id="con1"><i>+94 71 4565 2357</i></h2>
+                            </div>
+                            <h2 id="Gmap"><i> Google Map : </i></h1>
+                            <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63492.95578524651!2d80.
+                            51572838441683!3d5.95199109622418!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae138d151937
+                            cd9%3A0x1d711f45897009a3!2sMatara!5e0!3m2!1sen!2slk!4v1635395703858!5m2!1sen!2slk" width="200" 
+                            height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                        <div class="Img4">
+                            <img id="img4" src="Img/Contact.jpg" alt="Contact Us">
+                        </div>
+                        <div class="Contact">
+                            <img id="contact" src="Img/Contact1.jpg" alt="Contact Us">
+                        </div>
+                        <img id="img5" src="Img/Img5.jpg" alt="Img5">
+                        <div class="Reviews">
+                            <div class="Rev">
+                            <h1 id="Topic"><i> User_Reviews </i></h1>
+                            </div>
+                            <div id="rev">
+                                <ul id="list2">
+                                    <li>I got good job in London after this course - Azan Zaheer</li>
+                                    <li>I'm doing a PHD on web development after this course - Ashley Anderson</li>
+                                    <li>I got 10,000 USD for my first salary - John Stark</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="Inquire">
+                            <h1 id="Topic" ><i>Instant Inquiries</i></h1>
+                            <label id="l1"> Full Name </label>
+                                <input id="fname" type="text" placeholder="Full Name">
+                                <br>
+                            <label id="l1"> E-mail </label>
+                                <input id="mail" type="email" placeholder="E-mail">
+                                <br>
+                            <label id="l1"> Contact Number </label>
+                                <input id="number" type="number" placeholder="Contact Number">
+                                <br><br>
+                            <span id="l1">
+                                <input type="radio" value="Gender">
+                                <label for="male">Male</label>
+                            </span>
+                            <span id="l1">
+                                <input type="radio" value="Gender">
+                                <label for="female">Female</label>
+                            </span>
+                            <button id="inquire"><i><b> Inquire </b></i></button>
+                        </div>
+					</div>
+
+                    <!-- Courses Page -->
+
+					<div id="courses" class="tab-pane fade">
+						<div class="Courses">
+                            <img id="cour" src="Img/Courses.jpg" alt="Courses">
+                        </div>
+                        <div class="Java">
+                            
+                                <h1 id="Topic"><i>Programming in Java</i></h1>
+                                <p id="p1">
+                                    In here you can learn in depth the advanced script language called Java.
+                                </p>
+                                <h3 id="click"><i>Click below buttons to go:</i></h3>
+                                <a href="#course_details-Java" aria-label="course_details-Java"><button id="course"><i><b> Course Details </b></i></button></a>
+                                <a href="#course_schedule-Java" aria-label="course_schedule-Java"><button id="course"><i><b> Course Schedule </b></i></button></a>
+                            
+                        </div>
+                        <div class="HTML">
+                            
+                                <h1 id="Topic" ><i>HTML</i></h1>
+                                <p id="p1">
+                                    In here you can learn in depth to build structure web pages and its contents using HTML language.
+                                </p>
+                                <h3 id="click"><i>Click below buttons to go:</i></h3>
+                                <a href="#course_details-HTML" aria-label="course_details-HTML"><button id="course"><i><b> Course Details </b></i></button></a>
+                                <a href="#course_schedule-HTML" aria-label="course_schedule-HTML"><button id="course"><i><b> Course Schedule </b></i></button></a>
+                            
+                        </div>
+                        <div class="Img9">
+                            <img id="img9" src="Img/Img9.jpg" alt="Img9">
+                        </div>
+                        <div class="Img10">
+                            <img id="img10" src="Img/Img10.jpg" alt="Img10">
+                        </div>
+                        <div class="Reg">
+                            <br><br><br>
+                            <h3 id="click"><i>Click below button to go:</i></h3>
+                            <br>
+                            <a href="#registration" aria-label="registration"><button id="reg"><i><b> Register Now </b></i></button></a>
+                        </div>
+					</div>
+                    
+                     <!-- Course Details(Java) -->
+                
+                
+                    <div id="course_details-Java" class="tab-pane fade">
+                        <div class="Outline">
+                            <h1 id="Topic"><i>Curriculum Outline</i></h1>
+                            <img id="outline" src="Img/Outline1.jpg" alt="Outline">
+                            <table id="tab1">
+                                <tr>
+                                    <th id="th1"> Modules </th>
+                                    <th id="th1"> Topics </th>
+                                    <th id="th1"> Duration </th>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td>
+                                        Java Methods <br>
+                                        Java Classes <br>
+                                        Assignments <br>
+                                        project
+                                    </td>
+                                    <td> 15 Days </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 02 </td>
+                                    <td>
+                                        Java File Handling <br>
+                                        Java How To <br>
+                                        Assignments <br>
+                                        project
+                                    </td>
+                                    <td> 15 Days </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 03 </td>
+                                    <td>
+                                        Java Reference <br>
+                                        Java Examples <br>
+                                        Assignments <br>
+                                        project
+                                    </td>
+                                    <td> 15 Days </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="Overview">
+                            <h1 id="Topic"><i>Programme Overview</i></h1>
+                            <img id="overview" src="Img/Overview1.png" alt="Overview">
+                            <p id="p1">
+                                Work on amazing Java projects and strengthen your resume. In this article, 
+                                DataFlair is providing you tons of project ideas, from beginner to advanced level. 
+                                Project based learning is a proven technique to master the technology.
+                            </p>
+                            <p id="p1">
+                                We are providing a humongous list of Java projects; it’s time to work on a live 
+                                project from scratch. Along with the project ideas, we are offering Java project abstracts.
+                            </p>
+                        </div>
+                        <img id="img11" src="Img/Img11.jpg" alt="Img11">
+                    </div>
+
+
+                    <!-- Course Schedule(Java) -->
+
+                    <div id="course_schedule-Java" class="tab-pane fade">
+                        <div class="Table">
+                            <h1 id="Topic"><i>Time Table</i></h1>
+                            <table id="tab2">
+                                <tr>
+                                    <th id="th1"> Module </th>
+                                    <th id="th1"> Date </th>
+                                    <th id="th1"> Lecturer </th>
+                                    <th id="th1"> Duration </th>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td> 2022/01/01 </td>
+                                    <td> Lec. Sushanth Rajput </td>
+                                    <td> 2 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td> 2022/01/03 </td>
+                                    <td> Lec. Sushanth Rajput </td>
+                                    <td> 2 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td> 2022/01/05 </td>
+                                    <td> Lec. Sushanth Rajput </td>
+                                    <td> 2 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Assignment 1,2 </td>
+                                    <td> 2021/01/08 </td>
+                                    <td> Lec. Andrew Smith </td>
+                                    <td> 3 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Project 01 </td>
+                                    <td> 2022/01/12 </td>
+                                    <td> Lec. Even Gregory </td>
+                                    <td> 4 Hours </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="Materials">
+                            <h1 id="Topic"><i>Course Materials</i></h1>
+                            <ul id="list1">
+                                <br>
+                                <li>W3 Website</li>
+                                <br>
+                                <li>IU Slides</li>
+                                <br>
+                                <li> Linked-in Videos </li>
+                                <br>
+                                <li> Youtube Videos </li>
+                                <br>
+                                <li> Books </li>
+                                <br>
+                                <li> Guild Documents </li>
+                            </ul>
+                        </div>
+                        <img id="img12" src="Img/Img12.jpg" alt="Img12">
+                        <div class="Duration">
+                            <h1 id="Topic" ><i>Course Duration</i></h1>
+                            <p id="p1">
+                                This is a 12 month campus course. There are 5 working days per week.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- Course Details(HTML) -->
+
+                    <div id="course_details-HTML" class="tab-pane fade">
+                        <div class="Outline">
+                            <h1 id="Topic"><i>Curriculum Outline</i></h1>
+                            <img id="outline" src="Img/Outline2.jpg" alt="Outline">
+                            <table id="tab1">
+                                <tr>
+                                    <th id="th1"> Modules </th>
+                                    <th id="th1"> Topics </th>
+                                    <th id="th1"> Duration </th>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td>
+                                        HTML Forms <br>
+                                        HTML Graphics <br>
+                                        Assignments <br>
+                                        project
+                                    </td>
+                                    <td> 15 Days </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 02 </td>
+                                    <td>
+                                        HTML Media <br>
+                                        HTML APIs <br>
+                                        Assignments <br>
+                                        project
+                                    </td>
+                                    <td> 15 Days </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 03 </td>
+                                    <td>
+                                        HTML Examples <br>
+                                        HTML References <br>
+                                        Assignments <br>
+                                        project
+                                    </td>
+                                    <td> 15 Days </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="Overview">
+                            <h1 id="Topic"><i>Programme Overview</i></h1>
+                            <img id="overview" src="Img/Overview2.jpg" alt="Overview">
+                            <p id="p3">
+                                HTML is a powerful coding tool for Web development. It is used along with CSS to design and 
+                                build websites. So, it goes without saying that if you wish to make it big in the domain of 
+                                Web development, you must get your base right – learn HTML. Thankfully, HTML has one of the 
+                                simplest learning curves, and you don’t even need any prior programming experience to learn HTML!
+                            </p>
+                            <p id="p3">
+                                Working on your own HTML projects will help you test your practical knowledge in the real-world 
+                                scenario, sharpen your coding skills, and, most importantly, be a solid boost for your resume.
+                            </p>
+                        </div>
+                        <img id="img11" src="Img/Img11.jpg" alt="Img11">
+                    </div>
+
+
+                    <!-- Course Schedule(HTML) -->
+
+                    <div id="course_schedule-HTML" class="tab-pane fade">
+                        <div class="Table">
+                            <h1 id="Topic"><i>Time Table</i></h1>
+                            <table id="tab2">
+                                <tr>
+                                    <th id="th1"> Module </th>
+                                    <th id="th1"> Date </th>
+                                    <th id="th1"> Lecturer </th>
+                                    <th id="th1"> Duration </th>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td> 2022/01/01 </td>
+                                    <td> Lec. Sushanth Rajput </td>
+                                    <td> 2 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td> 2022/01/03 </td>
+                                    <td> Lec. Sushanth Rajput </td>
+                                    <td> 2 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Module 01 </td>
+                                    <td> 2022/01/05 </td>
+                                    <td> Lec. Sushanth Rajput </td>
+                                    <td> 2 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Assignment 1,2 </td>
+                                    <td> 2021/01/08 </td>
+                                    <td> Lec. Andrew Smith </td>
+                                    <td> 3 Hours </td>
+                                </tr>
+                                <tr>
+                                    <td> Project 01 </td>
+                                    <td> 2022/01/12 </td>
+                                    <td> Lec. Even Gregory </td>
+                                    <td> 4 Hours </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="Materials">
+                            <h1 id="Topic"><i>Course Materials</i></h1>
+                            <ul id="list1">
+                                <br>
+                                <li>W3 Website</li>
+                                <br>
+                                <li>IU Slides</li>
+                                <br>
+                                <li> Linked-in Videos </li>
+                                <br>
+                                <li> Youtube Videos </li>
+                                <br>
+                                <li> Books </li>
+                                <br>
+                                <li> Guild Documents </li>
+                            </ul>
+                        </div>
+                        <img id="img12" src="Img/Img12.jpg" alt="Img12">
+                        <div class="Duration">
+                            <h1 id="Topic" ><i>Course Duration</i></h1>
+                            <p id="p1">
+                                This is a 12 month campus course. There are 5 working days per week.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- Registration Page -->
+
+                    <div id="registration" class="tab-pane fade">
+                        <form action="Thank_You.html" onsubmit="return validateForm()"  method="POST">
+                            <div class="Member">
+                                <h1 id="Topic"><i>*Become a Registered ABC Member*</i></h1>
+                                <center>
+                                <p id="p2">
+                                    By registering with ABC you will be eligible for all the privileges we offer. 
+                                    At the same time you must ensure that you agree to our privacy policy.
+                                </p>
+                                </center>
+                            </div>
+                            <div class="Registration">
+                                <h1 id="Topic"><i>Registration Application</i></h1>
+                                <label id="label1"> First Name </label>
+                                <input id="firstn" type="text" placeholder="First Name" onkeyup="lettersOnly(this)" required>
+                                <br><br>
+                                <label id="label1"> Last Name : </label>
+                                <input id="lastn" type="text" placeholder="Last Name" onkeyup="lettersOnly(this)" required>
+                                <br><br>
+                                <label id="label1" for="bday">Date of Birth : </label>
+                                <input type="date" id="birthd" name="birthday" placeholder="....." required>
+                                <br><br>
+                                <label id="label1"> NIC Number : </label>
+                                <input id="IDnum" type="text" placeholder="0123456789...V/X" maxlength="12" required>
+                                <br><br>
+                                <label id="label1"> E-mail : </label>
+                                <input id="email" type="email" placeholder="abcde....@gmail.com" required>
+                                <br><br>
+                                <label id="label1"> Phone Number : </label>
+                                <select id="countryc">
+                                    <option>+94</option>
+                                    <option>+91</option>
+                                    <option>+1</option>
+                                    <option>+32</option>
+                                    <option>+55</option>
+                                </select>
+                                <input id="number1" type="tel" placeholder="123-456-789" maxlength="12" onkeypress="isInputNumber(event)">
+                                <br><br>
+                                <label id="label1" for="gender">Gender : </label>
+                                <label id="label2" for="gender1">Male</label>                   
+                                <input type="radio" id="gender1" name="gender" value="male">
+                                <label id="label3" for="gender1">Female</label>
+                                <input type="radio" id="gender2" name="gender" value="female">
+                                <br><br>
+                                <label id="label1" for="courses0">Interest Course : </label>
+                                <select id="course1" name="course" required>
+                                    <option  value="HTML">Please select a course</option>
+                                    <option  value="HTML">Java</option>
+                                    <option  value="HTML">HTML</option>
+                                </select>
+                                <br><br>
+                                <div id="OL">
+                                    <label id="label1"> GCE O/L Result Sheet : </label>
+                                    <input id="result" type="file" placeholder="upload a file" required>
+                                </div>
+                                <div id="AL">
+                                    <label id="label1"> GCE A/L Result Sheet : </label>
+                                    <input id="result" type="file" placeholder="upload a file" required>
+                                </div>
+                                <br>
+                                <button id="res" type="reset" value="Reset"><i><b> Reset </b></i></button>
+                                <button id="register" onclick="myFunction()"><i><b> Register </b></i></button>
+                            </div>
+                            <img id="img13" src="Img/Img13.jpg" alt="Img13">
+                            <img id="img14" src="Img/Img14.jpg" alt="Img14">
+                        </form>
+                    </div>
+
+                    
+                    <!-- Thank You Page -->
+                    <!--
+                    <div id="thank_you" class="tab-pane fade">
+                        <div class="Thank">
+                            <img id="thank" src="Img/Thank.jpg" alt="Thank">
+                        </div>
+                        <div class="ThankYou">
+                            <h1 id="topic"><i><u><center> Thank You For Joining With ABC Institute </center></u></i></h1>
+                            <p id="p1">
+                                You have successfully registered. <br>
+                                Congratulations from ABC Learning Center for joining with us.
+                            </p>
+                        </div>
+                        <img id="img15" src="Img/Img15.jfif" alt="Img15">
+                        <img id="img16" src="Img/Img16.jpg" alt="Img16">
+                    </div>-->
+
+
+                    <!-- Sitemap Page -->
+
+                    <div id="site_map" class="tab-pane fade">
+                        <div class="Img6">
+                            <img id="img6" src="Img/Img6.jpg" alt="Img6">
+                        </div> 
+                        <div class="Sitemap">
+                            <div id="home">
+                                <a href="#Home" aria-label="Home"><button id="topic1"><b> Home Page </b></button></a>
+                                <ul id="list3">
+                                    <li><a href="#Home" aria-label="Home"><button id="but1"><i> Offers </i></button></a></li>
+                                    <li><a href="#Home" aria-label="Home"><button id="but1"><i> Benefits </i></button></a></li>
+                                    <li><a href="#Home" aria-label="Home"><button id="but1"><i> Success Stories </i></button></a></li>
+                                </ul>
+                            </div>
+                            <div id="about">
+                                <a href="#about_us" aria-label="about_us"><button id="topic1"><b> About Us </b></button></a>
+                                <ul id="list3">
+                                    <li><a href="#about_us" aria-label="about_us"><button id="but1"><i> Mission </i></button></a></li>
+                                    <li><a href="#about_us" aria-label="about_us"><button id="but1"><i> Vision </i></button></a></li>
+                                    <li><a href="#about_us" aria-label="about_us"><button id="but1"><i> Who We Are </i></button></a></li>
+                                    <li><a href="#about_us" aria-label="about_us"><button id="but1"><i> Annual Report </i></button></a></li>
+                                </ul>
+                            </div>
+                            <div id="contact1">
+                                <a href="#contact_us" aria-label="contact_us"><button id="topic1"><b> Contact Us </b></button></a>
+                                <ul id="list3">
+                                    <li><a href="#contact_us" aria-label="contact_us"><button id="but1"><i> Telephone Number </i></button></a></li>
+                                    <li><a href="#contact_us" aria-label="contact_us"><button id="but1"><i> Google Map </i></button></a></li>
+                                    <li><a href="#contact_us" aria-label="contact_us"><button id="but1"><i> E-mail Address </i></button></a></li>
+                                    <li><a href="#contact_us" aria-label="contact_us"><button id="but1"><i> User Reviews </i></button></a></li>
+                                    <li><a href="#contact_us" aria-label="contact_us"><button id="but1"><i> Instant Inquires </i></button></a></li>
+                                </ul>
+                            </div>
+                            <div id="courses1">
+                                <a href="#courses" aria-label="courses"><button id="topic1"><b> Courses </b></button></a>
+                                <ul id="list3">
+                                    <li><a href="#courses" aria-label="courses"><button id="but1"><i> Programming in Java </i></button></a></li>
+                                    <li><a href="#courses" aria-label="courses"><button id="but1"><i> HTML </i></button></a></li>   
+                                    <li><a href="#courses" aria-label="courses"><button id="but1"><i> Register Now </i></button></a></li>
+                                </ul>
+                            </div>
+                            <div id="Java">
+                                <a href="#course_details-Java" aria-label="course_details-Java"><button id="topic1"><i><b> Course Details(Java) </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#course_details-Java" aria-label="course_details-Java"><button id="but1"><i> Curriculum Outline </i></button></a></li>
+                                    <li><a href="#course_details-Java" aria-label="course_details-Java"><button id="but1"><i> Programme Overview </i></button></a></li>
+                                </ul>
+                                <a href="#course_schedule-Java" aria-label="course_schedule-Java"><button id="topic2"><i><b> Course Schedule(Java) </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#course_schedule-Java" aria-label="course_schedule-Java"><button id="but1"><i> Time Table </i></button></a></li>
+                                    <li><a href="#course_schedule-Java" aria-label="course_schedule-Java"><button id="but1"><i> Course Materials </i></button></a></li>
+                                    <li><a href="#course_schedule-Java" aria-label="course_schedule-Java"><button id="but1"><i> Duration </i></button></a></li>
+                                </ul>
+                            </div>
+                            <div id="HTML">
+                                <a href="#course_details-HTML" aria-label="course_details-HTML"><button id="topic1"><i><b> Course Details(HTML) </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#course_details-HTML" aria-label="course_details-HTML"><button id="but1"><i> Curriculum Outline </i></button></a></li>
+                                    <li><a href="#course_details-HTML" aria-label="course_details-HTML"><button id="but1"><i> Programme Overview </i></button></a></li>
+                                </ul>
+                                <a href="#course_schedule-HTML" aria-label="course_schedule-HTML"><button id="topic2"><i><b> Course Schedule(HTML) </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#course_schedule-HTML" aria-label="course_schedule-HTML"><button id="but1"><i> Time Table </i></button></a></li>
+                                    <li><a href="#course_schedule-HTML" aria-label="course_schedule-HTML"><button id="but1"><i> Course Materials </i></button></a></li>
+                                    <li><a href="#course_schedule-HTML" aria-label="course_schedule-HTML"><button id="but1"><i> Duration </i></button></a></li>
+                                </ul>
+                            </div>
+                            <div id="registration">
+                                <a href="#registration" aria-label="registration"><button id="topic1"><i><b> Registration </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#registration" aria-label="registration"><button id="but1"><i> Application </i></button></a></li>
+                                </ul>
+                            </div>
+                        <!--<div id="Thank1">
+                                <a href="#thank_you"><button id="topic1"><i><b> Thank You </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#thank_you"><button id="but1"><i> Thank You </i></button></a></li>
+                                </ul>
+                            </div> -->
+                            <div id="privacy1">
+                                <a href="#privacy_policy" aria-label="privacy_policy"><button id="topic1"><i><b> Privacy Policy </b></i></button></a>
+                                <ul id="list3">
+                                    <li><a href="#privacy_policy" aria-label="privacy_policy"><button id="but1"><i> Personal Data Privacy </i></button></a></li>
+                                    <li><a href="#privacy_policy" aria-label="privacy_policy"><button id="but1"><i> Terms and Conditions </i></button></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="Img7">
+                            <img id="img7" src="Img/Img7.jpg" alt="Img7">
+                        </div>
+                    </div>
+
+                   
+                    <!-- Privacy Policy -->
+
+				    <div id="privacy_policy" class="tab-pane fade">
+						<div class="Personal">
+                            <h1 id="Topic"><i>Personal Data Privacy</i></h1>
+                            <p id="p1">
+                                We use reasonable organizational, technical, and administrative measures to protect data under 
+                                our control. Unfortunately, no data transmission over the internet or data storage system can be 
+                                guaranteed to be 100% secure. If you feel that the security of any data that we hold about you 
+                                has been compromised, please immediately notify us of the problem by contacting us in accordance 
+                                with the “Contact Us” section in the menu bar.
+                            </p>
+                            <p id="p1">
+                                We will never use your personal data to advertise, promote, or market third-party goods or 
+                                services to you. Additionally, we will not license or publish any of your personal data. 
+                                We do not and will not sell any personal data to third parties for their own commercial use. 
+                            </p>
+                        </div>
+                        <div class="Privacy">
+                            <img id="privacy" src="Img/Privacy.jpg" alt="Privacy">
+                        </div>
+                        <div class="Img8">
+                            <img id="img8" src="Img/Img8.jpg" alt="Img8">
+                        </div>
+                        <div class="Terms">
+                            <h1 id="Topic"><i>Terms and Conditions</i></h1>
+                            <ol id="list4">
+                                <li> Responsibility of Users of the Website, Products and Services </li>
+                                <li> Fees and Payments </li>
+                                <li> Use of Third Party Content and Materials </li>
+                                <li> Content Posted on Other Websites </li>
+                                <li> Copyright Infringement </li>
+                                <li> Trademarks </li>
+                                <li> Indemnification </li>
+                            </ol>
+                        </div>
+					</div>
+				</div>
+			</section>
+
+            <!-- Starting Footer -->
+
+			<section class="footer">
+                <div class="Footer">
+                    <div id="Location">
+                        <br>
+                        <h2 ><i>Institute Location:</i></h2>
+                        <h4 id="place"> ABC Learning Center, 221/A1, galle road, Matara,<br> Sri Lanka. </h4>
+                    </div>
+        
+                    <!-- creating Social Media Icons -->
+                    <div id="Social">
+                        <h2><i>Stay Connected With Us:</i></h2>
+                            <div class="Icons">
+                                <a href="https://www.facebook.com/" aria-label="facebook"><img id="FB" src="Img/FB.png" alt="FB"></a>
+                                <a href="https://ads.twitter.com/" aria-label="twitter"><img id="Twitter" src="Img/Twitter.png" alt="Twitter"></a>
+                                <a href="https://www.whatsapp.com/" aria-label="whatsapp"><img id="Whatsapp" src="Img/Whatsapp.png" alt="Whatsapp"></a>
+                                <a href="https://www.instagram.com/" aria-label="insta"><img id="Insta" src="Img/Insta.png" alt="Instergram"></a>
+                                <a href="https://lk.linkedin.com/" aria-label="linkedin"><img id="Linkedin" src="Img/Linkedin.png" alt="Linkedin"></a>
+                            </div>
+                    </div>
+                </div>
+			</section>
+		</body>
+	</html>

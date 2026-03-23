@@ -1,0 +1,893 @@
+/* Header */
+
+body{
+    background-image: linear-gradient(black,white,lightgray,blue);      /* create background colour */
+    max-width: 1400px;
+}
+
+.header{
+    background-image: url("../Img/Home1.jpg");      /* set background image for header */
+    background-size: 700px 400px;
+    width: 1517px;
+    height: 140px;
+    border: solid thin;
+    }
+    #Logo1 img{
+        float: left;
+        height: 140px;
+        width: 135px;
+        margin-left: 4px
+    }
+    #Logo1{
+        background-image: url("../Img/04.jpg");     /* set background image for logo */
+        background-color:whitesmoke;
+        margin-top: -4px;
+        margin-left: -1px;
+        width: 145px;
+        height: 140px;
+        border: solid thin;
+        float: left;
+    }
+    #Logo2 img{
+        float: right;
+        height: 140px;
+        width: 135px;
+        margin-right: 5px
+    }
+    #Logo2{
+        background-image: url("../Img/04.jpg");     /* set background image for logo */
+        margin-top: -4px;
+        margin-right: -1px;
+        width: 145px;
+        height: 140px;
+        border: solid thin;
+        float: right;
+    }
+    #Name{
+        font-size: 80px;
+        text-align: center;
+        margin-top: 15px;
+        color: lightyellow;
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color:gray;
+    }
+
+/* Menu Buttons */
+
+.Menu{
+    width: 200px;
+    height: 520px;
+    align-self: center;
+    background-image: url("../Img/Home1.jpg");      /* set background image for menu */
+}
+    #menu{
+        color:yellow;
+        margin-top: -25px
+    }
+    .Buttons #B1,#B2,#B3,#B4,#B5,#B6{
+        width: 160px;
+        height: 35px;
+        font-size: 20px;
+        background-color:wheat;
+        
+    }
+    .Buttons #B1:hover,#B2:hover,#B3:hover,#B4:hover,#B5:hover,#B6:hover{       /* creating hover effect for menu buttons */
+        background-color: lightgreen;
+        color: red;
+    }
+
+/* Home Page */
+
+.Welcome{
+    background-image: url("../Img/Home1.jpg");      /* set background image for welcome words */
+    color: cyan;
+    font-size: 22px;
+    height: 100px;
+    width: 1325px;
+    float: right;
+    margin-top: -100px;
+    margin-right: -119px;
+} 
+    #Welcome{
+        text-decoration-line:underline;
+        text-align: center;
+        
+    }
+#Topic{
+    color:red;
+    text-align: center;
+}
+.Offers{
+    height: 420px;
+    width: 450px;
+    margin-left: 190px;
+    margin-top: -420px;
+    border: solid thin transparent;
+}
+    #list1{
+        font-size: x-large;
+        text-align: left;
+    }
+
+    #p1{
+        margin-left: 5px;
+        font-size: x-large;
+        text-align: center;
+    }
+.Benefits{
+    height: 420px;
+    width: 450px;
+    float: right;
+    margin-top: -437px;
+    margin-right: -100px;
+}
+.Image1{
+    margin-left: 675px;
+    margin-top: -418px;
+    margin-right: 410px;
+}
+    #image1{
+        margin-left: -29px;
+        margin-top: -2px;
+        height: 418px;
+        width:410px;
+        margin-bottom: -6px;
+    }  
+.Story{
+    background-image: url("../Img/Home1.jpg");      /* set background image for success stories */
+    height: 259px;
+    width: 1519px;  
+    margin-top: -13px;
+    margin-right: -8px;
+}
+    #S1, #S2, #S3, #S4, #S5{
+        height: 170px;
+        width: 292.8px;
+        border-radius: 30px;
+        margin-left: 6px;
+    }
+
+/* Footer */
+
+.Footer{
+    background-image: url("../Img/Home1.jpg");      /* set background image for footer */
+    height: 145px;
+    width: 1519px;
+    margin-top: -19px;
+    margin-right: -5px;
+    margin-bottom: -8px;
+}
+    #Location{
+        height: 140px;
+        width: 500px;
+        margin-left: 10px;
+        color: yellow;
+        margin-bottom: -8px;
+    }
+    #place{
+        color: whitesmoke;
+        margin-left: 50px;
+    }
+    #Social{
+        color: yellow;
+        height: 140px;
+        width: 500px;
+        float: right;
+        margin-top: -130px;
+        text-align: center;
+    }
+    .Icons{
+        height: 50px;
+        width: 500px;
+    }
+        #FB, #Twitter, #Whatsapp, #Insta, #Linkedin{
+            height: 50px;
+            width: 50px;
+        }
+
+/* About Us Page */
+
+.Mission{
+    height: 120px;
+    width: 1300px;
+    float: right;
+    margin-top: -530px;
+    margin-right: -100px;
+}
+.Img1{
+    background-image: url("../Img/Home1.jpg");
+    height: 200px;
+    width: 1320px;
+    float: right;
+    margin-top: -360px;
+    margin-right: -120px;
+}
+#img1{
+    margin-left: 100px;
+    height: 200px;
+    width: 650px;
+}
+#img2{
+    margin-left: 50px;
+    height: 200px;
+    width: 250px;
+}
+.Vision{
+    height: 145px;
+    width: 1300px;
+    float: right;
+    margin-right: -110px;
+    margin-top: -146px;
+    border-bottom: solid thin;
+}
+.Who{
+    height: 330px;
+    width: 480px;
+    border: solid transparent;
+    margin-bottom: 20px;
+}
+
+#img3{
+    height: 350px;
+    width: 460px;
+    margin-left: 490px;
+    margin-top: -372px;
+    border-left: solid thin;
+    border-right: solid thin;
+}
+.Report{
+    height: 334px;
+    width: 540px;
+    float: right;
+    border: solid transparent;
+    margin-top: -338px;
+    margin-right: -100px;
+}
+    #R2020, #R2019, #R2018{
+        width: 100px;
+        height: 30px;
+        font-size: 15px;
+        margin-left: 55px;
+        background-color:wheat;
+        
+    }
+    #R2017, #R2016{
+        width: 100px;
+        height: 30px;
+        font-size: 15px;
+        margin-left: 110px;
+        background-color:wheat;
+    }
+
+/* Contact Us Page */
+
+.Cont1{
+    height: 150px;
+    width: 1200px;
+    margin-top: -240px;
+    float: right;
+    margin-left: -8px;
+    margin-right: -8px;
+}
+    #Num1{
+        text-align: left;
+        margin-right: 200px;
+    }
+    #con1{
+        margin-left: 80px;
+        margin-top: -5px;
+    }
+#Gmap{
+    margin-left: 780px;
+    margin-top: -150px;
+}
+    #map{
+        height: 200px;
+        width: 200px;
+        float: right;
+        margin-top: -90px;
+    }
+.Img4{
+    height: 250px;
+    width: 660px;
+    margin-top: -273px;
+    margin-left: 200px;
+}
+    #img4{
+        height: 250px;
+        width: 660px;
+    }
+.Contact{
+    height: 250px;
+    width: 659px;
+    margin-top: -250px;
+    margin-right: -119px;
+    float: right;
+}
+    #contact{
+        height: 250px;
+        width: 659px;
+    }
+#img5{
+    height: 203px;
+    width: 200px;
+    margin-top: 23px;
+    margin-bottom: 18px;
+}
+.Reviews{
+    height: 220px;
+    width: 654px;
+    margin-left: 193px;
+    margin-top: -248px;
+    margin-right: -8px;
+    margin-bottom: 18px;
+    border: solid transparent;
+    border-right:solid thin black;
+}
+    .Rev{
+        height: 30px;
+        width: 654px;
+    }
+    #list2{
+        font-size: x-large;
+        text-align: left;
+        list-style: square;
+        margin-top: 20px;
+    }
+.Inquire{
+    height: 223px;
+    width: 654px;
+    float: right;
+    margin-top: -243px;
+    margin-right: -100px;
+    border: solid transparent;
+    border-left:solid thin black;
+}
+    #l1{
+        margin-left: 20px;
+    }
+    #fname{
+        margin-left: 57px;
+        min-width: 250px;
+    }
+    #mail{
+        margin-left: 82px;
+        min-width: 250px;
+    }
+    #number{
+        margin-left: 15px;
+        min-width: 250px;
+    }
+    #inquire{
+        float: right;
+        width: 120px;
+        height: 30px;
+        font-size: 20px;
+        background-color:wheat;
+        margin-top: -20px;
+        margin-right: 20px;
+    }
+
+/* Sitemap Page */
+
+.Img6{
+    float: right;
+    height: 200px;
+    width: 1316px;
+    margin-top: -520px;
+    margin-left: 108px;
+    margin-right: -8px;
+}
+    #img6{
+        height: 200px;
+        width: 1319px;
+        margin-left: 108px;
+    }
+.Sitemap{
+    float: right;
+    height: 300px;
+    width: 1318px;
+    margin-top: -320px;
+    margin-left: -8px;
+    margin-right: -8px;
+    border: transparent;
+}
+    #home{
+        margin-left: 90px;
+        height: 600;
+        width: 300px;
+    }
+        #topic1{
+            color: red;
+            margin-left: 40px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            height: 30px;
+            width: 180px;
+            background-color: sandybrown;
+        }
+        #topic1:hover{
+            color: black;
+            background-color: red;
+        }
+        #list3{
+            font-size: small;
+            list-style: none;
+        }
+            #but1{
+                width: 150px;
+                height: 30px;
+                margin-left: 15px;
+                margin-bottom: 10px;
+                color: black;
+                border-color: darkorange;
+                background-color: darkturquoise;
+            }
+            #but1:hover{
+                color: blue;
+                background-color: greenyellow;
+            }
+    #about{
+        height: 600;
+        width: 300px;
+        margin-left: 300px;
+        margin-top: -190px;
+    }
+    #contact1{
+        height: 600;
+        width: 300px;
+        margin-left: 510px;
+        margin-top: -230px;
+    }
+    #courses1{
+        height: 600;
+        width: 300px;
+        margin-left: 720px;
+        margin-top: -270px;
+    }
+    #Java{
+        height: 600;
+        width: 300px;
+        margin-left: 930px;
+        margin-top: -190px;
+    }
+    #topic2{
+        color: red;
+        margin-left: 40px;
+        margin-top: -20px;
+        margin-bottom: 10px;
+        height: 30px;
+        width: 180px;
+        background-color: sandybrown;
+    }
+    #topic2:hover{
+        color: black;
+        background-color: red;
+    }
+    #HTML{
+        height: 600;
+        width: 289px;
+        margin-left: 1140px;
+        margin-top: -315px;
+    }
+    #registration{
+        height: 600;
+        width: 300px;
+        margin-left: 90px;
+        margin-top: 50px;
+    }
+    #Thank1{
+        height: 600;
+        width: 300px;
+        margin-left: 90px;
+        margin-top: -190px;
+    }
+    #privacy1{
+        height: 300;
+        width: 300px;
+        margin-top: -110px;
+        margin-left: 300px;
+    }
+.Img7{
+    height: 285px;
+    width: 200px;
+    margin-right: -8px;
+}
+    #img7{
+        height: 266px;
+        width: 200px;
+        margin-right: -8px;
+    }
+
+/* Privacy Policy */
+
+.Personal{
+    height: 315px;
+    width: 1315;
+    margin-top: -520px;
+    float: right;
+    margin-right: -100px;
+    margin-left: 200px;
+}
+.Privacy{
+    float: right;
+    height: 200px;
+    width: 1315.5px;
+    margin-top: -200px;
+    margin-right: -119px;
+}
+    #privacy{
+        height: 200px;
+        width: 1319px;
+        margin-left: -2.9px;
+        margin-top: 0.6px;
+    }
+.Img8{
+    height: 285px;
+    width: 199px;
+    margin-right: -8px;
+}
+    #img8{
+        height: 266px;
+        width: 200px;
+        margin-right: -8px;
+    }
+.Terms{
+    float: right;
+    height: 285px;
+    width: 1250px;
+    margin-top: -290px;
+    margin-right: -120px;
+}
+#list4{
+    text-align: left;
+    font-size: 21px;
+    width: 1200px;
+}
+
+/* Courses Page */
+
+.Courses{
+    float: right;
+    height: 280px;
+    width: 1315px;
+    margin-top: -647px;
+    margin-left: -8px;
+    margin-right: -8px;
+}
+    #cour{
+        height: 280px;
+        width: 1319px;
+        margin-left: 107px;
+        margin-top: 240px;
+    }
+.Java{
+    height: 230px;
+    width: 654px;
+    float: right;
+    margin-top: -125px;
+    margin-right: 555px;
+    border: solid transparent;
+    border-right:solid thin black;
+}
+.HTML{
+    height: 230px;
+    width: 654px;
+    float: right;
+    margin-top: -230px;
+    margin-right: -100px;
+    border: solid transparent;
+    border-left:solid thin black;
+}
+    #click{
+        color: brown;
+        text-align: center;
+    }
+    #course{
+        background-color: wheat;
+        width: 140px;
+        height: 30px;
+        font-size: 15px;
+        margin-left: 120px;
+    }
+    #course:hover,#reg:hover{       /* set hover effect for course buttons */
+        color: red;
+        background-color: lightgreen;
+    }
+.Img9{
+    height: 245px;
+    width: 610px;
+    margin-top: -112px;
+    margin-bottom: 136px;
+}
+    #img9{
+        height: 232px;
+        width: 610px;
+    }
+.Img10{
+    float: right;
+    height: 250px;
+    width: 610px;
+    margin-top: -275px;
+    margin-right: -118px;
+}
+    #img10{
+        height: 232px;
+        width: 610px;
+    }
+.Reg{
+    height: 250px;
+    width: 293px;
+    border-top: solid thin;
+    margin-left: 610px;
+    margin-top: -275px;
+}
+    #reg{
+        background-color: wheat;
+        width: 140px;
+        height: 30px;
+        font-size: 15px;
+        margin-left: 75px;
+    }
+
+/* Course Details */
+
+.Outline{
+    height: 700px;
+    width: 654px;
+    margin-left: 207px;
+    margin-top: -518px;
+    margin-right: -8px;
+    border: solid transparent;
+    border-right:solid thin black;
+}
+    #outline{
+        height: 300px;
+        width: 660px;
+        margin-left: -10px;
+    }
+    #tab1{
+        height: 300px;
+        width: 659px;
+        text-align: center;
+        margin-left: -9.5px;
+    }
+        td,tr,th{
+            border: solid thin;
+        }
+        th{
+            background-color: crimson;
+        }
+        tr{
+            background-color:darkgray;
+        }
+        #th1{
+            text-align: center;
+        }
+.Overview{
+    height: 700px;
+    width: 654px;
+    float: right;
+    margin-top: -700px;
+    margin-right: -118px;
+    border: solid transparent;
+    border-left:solid thin black;
+}
+    #overview{
+        height: 300px;
+        width: 655px;
+    }
+#img11{
+    height: 185px;
+    width: 200px;
+    margin-top: -187px;
+    margin-bottom: 15px;
+}
+#p3{
+    margin-left: 5px;
+    font-size: 21px;
+}
+
+/* Course Schedule */
+
+.Table{
+    height: 500px;
+    width: 654px;
+    margin-left: 198px;
+    margin-top: -515px;
+    margin-right: 5px;
+    border: solid transparent;
+    border-right:solid thin black;
+}
+    #tab2{
+        height: 400px;
+        width: 650px;
+        text-align: center;
+    }
+
+.Materials{
+    height: 500px;
+    width: 654px;
+    float: right;
+    margin-top: -500px;
+    margin-right: -108px;
+    border: solid transparent;
+    border-left:solid thin;
+}
+#img12{
+    height: 200px;
+    width: 900px;
+    margin-top: 10px;
+    margin-left: -8px;
+    margin-bottom: 18px;
+}
+.Duration{
+    height: 195px;
+    width: 615px;
+    float: right;
+    margin-top: -218px;
+    margin-right: -105px;
+    border: solid transparent;
+    border-top: solid thin;
+}
+
+/* Registration Page */
+
+.Member{
+    background-image: url("../Img/Home1.jpg");      /* set background image for member content */
+    height: 100px;
+    width: 1319px;
+    float: right;
+    margin-top: -100px;
+    margin-left: -8px;
+    margin-right: -1129px;
+}
+    #p2{
+       color: whitesmoke;
+       font-size: 20px;
+       margin-top: -10px;
+    }
+.Registration{
+    height: 616px;
+    width: 1016px;
+    margin-top: -470px;
+    margin-left: 113px;
+    margin-right: -8px;
+    border-top: solid thin;
+}
+    #label1{
+        font-size: 20px;
+        margin-left: 30px;
+    }
+    #label2{
+        font-size: 15px;
+        margin-left: 160px;
+        font-style: italic;
+    }
+    #label3{
+        font-size: 15px;
+        margin-left: 20px;
+        font-style: italic;
+    }
+    
+    #firstn, #lastn, #birthd, #IDnum, #email, #course1, #password, #cpassword{
+        width: 400px;
+        height: 35px;
+    }
+    #birthd{
+        margin-left: 110px;
+    }
+    #countryc{
+        height: 35px;
+        margin-left: 88px;
+    }
+    #firstn{
+        margin-left: 138px;
+    }
+    #lastn{
+        margin-left: 128px;
+    }
+    #IDnum{
+        margin-left: 115px;
+    }
+    #email{
+        margin-left: 170px;
+    }
+    #number1{
+        width: 350px;
+        height: 35px;
+    }
+    #course1{
+        margin-left: 85px;
+    }
+    #OL{
+        margin-left: 30px;
+        width: 300px;
+    }
+    #AL{
+        margin-left: 380px;
+        margin-top: -58px;
+        width: 300px;
+    }
+    #result{
+        margin-left: 30px;
+    }
+#img13{
+    height: 217px;
+    width: 200px;
+    margin-left: -90px;
+    margin-top: -197px;
+    margin-bottom: 19px;
+}
+#register{
+    background-color: wheat;
+    width: 140px;
+    height: 30px;
+    font-size: 15px;
+    margin-left: 120px;
+    float: right;
+    margin-right: 70px;
+    margin-top: -50px;
+}
+#register:hover{        /* set hover effect for register button */
+    color: red;
+    background-color: lightgreen;
+}
+#res{
+    background-color: wheat;
+    width: 140px;
+    height: 30px;
+    font-size: 15px;
+    margin-left: 120px;
+    float: right;
+    margin-right: 70px;
+    margin-top: -90px;
+}
+#res:hover{     /* set hover effect for reset button */
+    color: red;
+    background-color: lightgreen;
+}
+#img14{
+    height: 637px;
+    width: 300px;
+    float: right;
+    margin-right: -1130px;
+    margin-top: -617px;
+}
+
+/* Thank You Page */
+
+.Thank{
+    float: right;
+    height: 330px;
+    width: 1316px;
+    margin-top: -520px;
+    margin-left: -8px;
+    margin-right: -119px;
+}
+    #thank{
+        height: 330px;
+        width: 1319px;
+        margin-left: -2.9px;
+        margin-top: 0.6px;
+    }
+.ThankYou{
+    float: right;
+    height: 188px;
+    width: 1316px;
+    margin-top: -190px;
+    margin-left: -8px;
+    margin-right: -100px;
+}
+#img15{
+    height: 300px;
+    width: 759px;
+    margin-bottom: 19px;
+}
+#img16{
+    height: 300px;
+    width: 760px;
+    margin-right: -118px;
+    margin-top: -319px;
+    float: right;
+}
